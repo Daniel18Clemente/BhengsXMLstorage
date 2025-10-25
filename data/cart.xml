@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<cart>
+  <user email="user@example.com">
+    <item id="1">
+      <name>Kimchi</name>
+      <price>150</price>
+      <quantity>2</quantity>
+    </item>
+  </user>
+<user email="daniel18clemente@gmail.com"/><user email="lanceestrella21@gmail.com"/><user email="dummyestrella@gmail.com"/><user email="waterlui882@gmail.com"/></cart>

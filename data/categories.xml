@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<categories>
+    <category>
+        <name>Filipino</name>
+        <description>Authentic Filipino Cuisine</description>
+    </category>
+    <category>
+        <name>Korean</name>
+        <description>Authentic Korean Cuisine</description>
+    </category>
+    <category>
+        <name>Special</name>
+        <description>Special Cuisine</description>
+    </category>
+<category><name>Japanese</name><description>Waves from Japan ~ Foods like sushi and onigiri</description></category><category><name>Indian</name><description>Foods like biryani ~ with lots of spices</description></category><category><name>Chinese</name><description>Foods like dumplings, and some are spicy too!</description></category></categories>
